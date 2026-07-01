@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Docs</title>
+    <style>
+        body {
+            background-image: url('https://i.ibb.co/PGgmqbvF/Flado-imut.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            color: white;
+            font-family: 'Impact', 'Arial Black', sans-serif;
+            box-sizing: border-box;
+            padding: 20px;
+            overflow: hidden;
+        }
+
+        h1 {
+            font-size: 3rem;
+            letter-spacing: 4px;
+            margin-bottom: 40px;
+            text-align: center;
+            background: linear-gradient(to bottom, #ffffff 20%, #ffcc00 50%, #ff3300 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0px -2px 4px #fff) drop-shadow(0px -4px 10px #ffcc00) drop-shadow(0px -10px 20px #ff6600) drop-shadow(0px -20px 40px #ff0000);
+        }
+
+        button {
+            font-family: sans-serif;
+            padding: 18px 45px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 30px;
+            border: none;
+            background: linear-gradient(45deg, #ff3300, #ffcc00, #ff007f);
+            color: white;
+            box-shadow: 0 0 15px #ff3300, 0 0 30px #ffcc00;
+            transition: all 0.2s ease;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px #ff3300, 0 0 40px #ffcc00;
+        }
+
+        button:active {
+            transform: scale(0.9);
+            box-shadow: 0 0 5px #ff3300;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="judul">22 OK PP 50K KONTOL AIKO KONTOL</h1>
+    <button id="tombol">⚡ TEKAN KONTOL!</button>
+
+    <script>
+        const linkTujuanKamu = "https://wa.me/6281459150135?text=halo%20bang%20fladov2"; 
+        const linkSuaraKamu = "https://files.catbox.moe/trbu78.mp3";
+        const audio = new Audio(linkSuaraKamu);
+
+        document.getElementById("tombol").onclick = function() {
+            audio.currentTime = 0;
+            const playPromise = audio.play();
+
+            if (playPromise !== undefined) {
+                playPromise.catch(error => {
+                    console.log("Ketuk layar dulu", error);
+                });
+            }
+
+            setTimeout(() => { 
+                window.location.href = linkTujuanKamu; 
+            }, 1000);
+        };
+    </script>
+</body>
+</html>
